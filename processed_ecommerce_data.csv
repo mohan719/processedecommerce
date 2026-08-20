@@ -1,0 +1,121 @@
+Order_ID,Order_Date,Order_Year,Order_Month,Order_Day,Order_Day_Of_Week,Is_Weekend,Customer_ID,Customer_Name,City,Region,Membership_Type,Product_ID,Product_Name,Category,Brand,Unit_Price,Quantity,Total_Amount,Order_Size,Payment_Method,Order_Status,Is_Cancelled
+O0051,2026-01-01,2026,1,1,Thursday,False,C008,Sara Ahmed,Hyderabad,South,Premium,P017,Yoga Mat,Sports,FitLife,899,4,3596,Bulk,Net Banking,Delivered,False
+O0091,2026-01-01,2026,1,1,Thursday,False,C002,Zoya Khan,Delhi,North,Regular,P011,Air Fryer,Home & Kitchen,CookSmart,4999,2,9998,Small,Credit Card,Delivered,False
+O0022,2026-01-02,2026,1,2,Friday,False,C023,Nikhil Sood,Chandigarh,North,Premium,P014,Data Science Handbook,Books,DataPress,899,4,3596,Bulk,Net Banking,Delivered,False
+O0106,2026-01-02,2026,1,2,Friday,False,C001,Aarav Sharma,Srinagar,North,Premium,P009,Coffee Maker,Home & Kitchen,HomeBrew,3499,1,3499,Single,Net Banking,Delivered,False
+O0076,2026-01-03,2026,1,3,Saturday,True,C019,Yusuf Dar,Srinagar,North,New,P015,Machine Learning Basics,Books,AIPress,999,1,999,Single,Debit Card,Delivered,False
+O0041,2026-01-04,2026,1,4,Sunday,True,C008,Sara Ahmed,Hyderabad,South,Premium,P012,Water Bottle,Home & Kitchen,HydroLife,699,5,3495,Bulk,Cash on Delivery,Delivered,False
+O0108,2026-01-04,2026,1,4,Sunday,True,C006,Ishita Gupta,Bengaluru,South,Premium,P020,Dumbbell Set,Sports,StrongFit,1999,1,1999,Single,Net Banking,Delivered,False
+O0110,2026-01-05,2026,1,5,Monday,False,C007,Aditya Verma,Pune,West,Regular,P005,Power Bank,Electronics,VoltPlus,1199,1,1199,Single,UPI,Delivered,False
+O0018,2026-01-05,2026,1,5,Monday,False,C003,Rohan Mehta,Mumbai,West,Premium,P011,Air Fryer,Home & Kitchen,CookSmart,4999,4,19996,Bulk,Net Banking,Cancelled,True
+O0104,2026-01-05,2026,1,5,Monday,False,C011,Vivaan Kapoor,Jaipur,North,New,P006,Hoodie,Clothing,UrbanWear,1599,3,4797,Small,Debit Card,Shipped,False
+O0028,2026-01-07,2026,1,7,Wednesday,False,C006,Ishita Gupta,Bengaluru,South,Premium,P011,Air Fryer,Home & Kitchen,CookSmart,4999,3,14997,Small,UPI,Delivered,False
+O0056,2026-01-08,2026,1,8,Thursday,False,C015,Karan Joshi,Chandigarh,North,Regular,P018,Football,Sports,SportZone,799,3,2397,Small,Debit Card,Delivered,False
+O0021,2026-01-09,2026,1,9,Friday,False,C026,Fatima Noor,Srinagar,North,Regular,P019,Cricket Bat,Sports,BatPro,2499,1,2499,Single,Debit Card,Cancelled,True
+O0046,2026-01-09,2026,1,9,Friday,False,C019,Yusuf Dar,Srinagar,North,New,P012,Water Bottle,Home & Kitchen,HydroLife,699,2,1398,Small,Cash on Delivery,Delivered,False
+O0043,2026-01-10,2026,1,10,Saturday,True,C003,Rohan Mehta,Mumbai,West,Premium,P012,Water Bottle,Home & Kitchen,HydroLife,699,4,2796,Bulk,Net Banking,Delivered,False
+O0027,2026-01-11,2026,1,11,Sunday,True,C002,Zoya Khan,Delhi,North,Regular,P008,Sneakers,Clothing,StepUp,2999,1,2999,Single,Cash on Delivery,Shipped,False
+O0034,2026-01-13,2026,1,13,Tuesday,False,C010,Mehak Bhat,Srinagar,North,Premium,P020,Dumbbell Set,Sports,StrongFit,1999,5,9995,Bulk,Credit Card,Delivered,False
+O0045,2026-01-14,2026,1,14,Wednesday,False,C006,Ishita Gupta,Bengaluru,South,Premium,P017,Yoga Mat,Sports,FitLife,899,1,899,Single,Debit Card,Cancelled,True
+O0112,2026-01-15,2026,1,15,Thursday,False,C012,Aisha Mir,Delhi,North,Premium,P006,Hoodie,Clothing,UrbanWear,1599,4,6396,Bulk,UPI,Delivered,False
+O0029,2026-01-15,2026,1,15,Thursday,False,C005,Kabir Ali,Lucknow,North,New,P017,Yoga Mat,Sports,FitLife,899,1,899,Single,Cash on Delivery,Cancelled,True
+O0079,2026-01-16,2026,1,16,Friday,False,C021,Aman Kumar,Delhi,North,Regular,P012,Water Bottle,Home & Kitchen,HydroLife,699,5,3495,Bulk,Debit Card,Delivered,False
+O0094,2026-01-17,2026,1,17,Saturday,True,C011,Vivaan Kapoor,Jaipur,North,New,P002,Mechanical Keyboard,Electronics,KeyPro,2499,4,9996,Bulk,Net Banking,Cancelled,True
+O0099,2026-01-17,2026,1,17,Saturday,True,C010,Mehak Bhat,Srinagar,North,Premium,P001,Wireless Headphones,Electronics,SoundMax,1499,2,2998,Small,UPI,Shipped,False
+O0081,2026-01-19,2026,1,19,Monday,False,C022,Alina Shah,Pune,West,New,P018,Football,Sports,SportZone,799,2,1598,Small,Credit Card,Delivered,False
+O0102,2026-01-20,2026,1,20,Tuesday,False,C021,Aman Kumar,Delhi,North,Regular,P012,Water Bottle,Home & Kitchen,HydroLife,699,3,2097,Small,Credit Card,Shipped,False
+O0120,2026-01-21,2026,1,21,Wednesday,False,C013,Rahul Das,Kolkata,East,Regular,P020,Dumbbell Set,Sports,StrongFit,1999,1,1999,Single,Cash on Delivery,Cancelled,True
+O0071,2026-01-21,2026,1,21,Wednesday,False,C020,Priya Menon,Chennai,South,Premium,P016,Atomic Habits,Books,MindReads,599,1,599,Single,UPI,Delivered,False
+O0025,2026-01-22,2026,1,22,Thursday,False,C026,Fatima Noor,Srinagar,North,Regular,P008,Sneakers,Clothing,StepUp,2999,2,5998,Small,Cash on Delivery,Cancelled,True
+O0105,2026-01-22,2026,1,22,Thursday,False,C020,Priya Menon,Chennai,South,Premium,P016,Atomic Habits,Books,MindReads,599,4,2396,Bulk,UPI,Delivered,False
+O0115,2026-01-23,2026,1,23,Friday,False,C014,Sana Malik,Mumbai,West,New,P007,Jacket,Clothing,NorthStyle,2499,2,4998,Small,Credit Card,Delivered,False
+O0038,2026-01-25,2026,1,25,Sunday,True,C024,Maryam Khan,Hyderabad,South,Regular,P008,Sneakers,Clothing,StepUp,2999,1,2999,Single,Credit Card,Delivered,False
+O0002,2026-01-25,2026,1,25,Sunday,True,C006,Ishita Gupta,Bengaluru,South,Premium,P003,Wireless Mouse,Electronics,TechGear,899,2,1798,Small,Debit Card,Delivered,False
+O0032,2026-01-25,2026,1,25,Sunday,True,C017,Dev Patel,Ahmedabad,West,Premium,P005,Power Bank,Electronics,VoltPlus,1199,2,2398,Small,Credit Card,Shipped,False
+O0011,2026-01-26,2026,1,26,Monday,False,C022,Alina Shah,Pune,West,New,P020,Dumbbell Set,Sports,StrongFit,1999,2,3998,Small,Net Banking,Cancelled,True
+O0107,2026-01-26,2026,1,26,Monday,False,C021,Aman Kumar,Delhi,North,Regular,P003,Wireless Mouse,Electronics,TechGear,899,2,1798,Small,Cash on Delivery,Delivered,False
+O0069,2026-01-27,2026,1,27,Tuesday,False,C028,Inaya Khan,Mumbai,West,Regular,P004,Smart Watch,Electronics,FitTech,3299,4,13196,Bulk,Debit Card,Delivered,False
+O0084,2026-01-27,2026,1,27,Tuesday,False,C013,Rahul Das,Kolkata,East,Regular,P004,Smart Watch,Electronics,FitTech,3299,3,9897,Small,Credit Card,Delivered,False
+O0086,2026-01-28,2026,1,28,Wednesday,False,C024,Maryam Khan,Hyderabad,South,Regular,P006,Hoodie,Clothing,UrbanWear,1599,5,7995,Bulk,Debit Card,Delivered,False
+O0026,2026-01-28,2026,1,28,Wednesday,False,C015,Karan Joshi,Chandigarh,North,Regular,P005,Power Bank,Electronics,VoltPlus,1199,2,2398,Small,UPI,Delivered,False
+O0042,2026-01-29,2026,1,29,Thursday,False,C012,Aisha Mir,Delhi,North,Premium,P008,Sneakers,Clothing,StepUp,2999,5,14995,Bulk,Net Banking,Delivered,False
+O0088,2026-01-30,2026,1,30,Friday,False,C022,Alina Shah,Pune,West,New,P008,Sneakers,Clothing,StepUp,2999,2,5998,Small,Debit Card,Cancelled,True
+O0082,2026-01-30,2026,1,30,Friday,False,C014,Sana Malik,Mumbai,West,New,P013,Python Programming,Books,TechBooks,749,4,2996,Bulk,Cash on Delivery,Delivered,False
+O0064,2026-01-30,2026,1,30,Friday,False,C007,Aditya Verma,Pune,West,Regular,P009,Coffee Maker,Home & Kitchen,HomeBrew,3499,4,13996,Bulk,Credit Card,Cancelled,True
+O0054,2026-01-30,2026,1,30,Friday,False,C019,Yusuf Dar,Srinagar,North,New,P007,Jacket,Clothing,NorthStyle,2499,3,7497,Small,Credit Card,Cancelled,True
+O0048,2026-02-02,2026,2,2,Monday,False,C020,Priya Menon,Chennai,South,Premium,P012,Water Bottle,Home & Kitchen,HydroLife,699,2,1398,Small,Debit Card,Cancelled,True
+O0098,2026-02-03,2026,2,3,Tuesday,False,C009,Arjun Nair,Kochi,South,Regular,P006,Hoodie,Clothing,UrbanWear,1599,1,1599,Single,Credit Card,Delivered,False
+O0012,2026-02-03,2026,2,3,Tuesday,False,C017,Dev Patel,Ahmedabad,West,Premium,P008,Sneakers,Clothing,StepUp,2999,5,14995,Bulk,Credit Card,Delivered,False
+O0040,2026-02-03,2026,2,3,Tuesday,False,C008,Sara Ahmed,Hyderabad,South,Premium,P010,Electric Kettle,Home & Kitchen,KitchenPro,1499,4,5996,Bulk,Cash on Delivery,Delivered,False
+O0119,2026-02-03,2026,2,3,Tuesday,False,C015,Karan Joshi,Chandigarh,North,Regular,P019,Cricket Bat,Sports,BatPro,2499,2,4998,Small,Debit Card,Delivered,False
+O0023,2026-02-04,2026,2,4,Wednesday,False,C015,Karan Joshi,Chandigarh,North,Regular,P013,Python Programming,Books,TechBooks,749,3,2247,Small,Debit Card,Delivered,False
+O0058,2026-02-05,2026,2,5,Thursday,False,C029,Sameer Qureshi,Jammu,North,New,P005,Power Bank,Electronics,VoltPlus,1199,5,5995,Bulk,UPI,Cancelled,True
+O0066,2026-02-05,2026,2,5,Thursday,False,C004,Ananya Singh,Jammu,North,Regular,P001,Wireless Headphones,Electronics,SoundMax,1499,2,2998,Small,Debit Card,Cancelled,True
+O0020,2026-02-06,2026,2,6,Friday,False,C010,Mehak Bhat,Srinagar,North,Premium,P012,Water Bottle,Home & Kitchen,HydroLife,699,3,2097,Small,Credit Card,Delivered,False
+O0090,2026-02-07,2026,2,7,Saturday,True,C022,Alina Shah,Pune,West,New,P019,Cricket Bat,Sports,BatPro,2499,2,4998,Small,Cash on Delivery,Shipped,False
+O0096,2026-02-07,2026,2,7,Saturday,True,C002,Zoya Khan,Delhi,North,Regular,P013,Python Programming,Books,TechBooks,749,1,749,Single,Net Banking,Shipped,False
+O0093,2026-02-08,2026,2,8,Sunday,True,C012,Aisha Mir,Delhi,North,Premium,P016,Atomic Habits,Books,MindReads,599,3,1797,Small,Debit Card,Delivered,False
+O0075,2026-02-08,2026,2,8,Sunday,True,C027,Harsh Vardhan,Noida,North,Premium,P004,Smart Watch,Electronics,FitTech,3299,4,13196,Bulk,UPI,Delivered,False
+O0039,2026-02-09,2026,2,9,Monday,False,C016,Hiba Sheikh,Srinagar,North,Premium,P020,Dumbbell Set,Sports,StrongFit,1999,5,9995,Bulk,Credit Card,Delivered,False
+O0006,2026-02-09,2026,2,9,Monday,False,C003,Rohan Mehta,Mumbai,West,Premium,P018,Football,Sports,SportZone,799,3,2397,Small,UPI,Delivered,False
+O0007,2026-02-10,2026,2,10,Tuesday,False,C011,Vivaan Kapoor,Jaipur,North,New,P003,Wireless Mouse,Electronics,TechGear,899,3,2697,Small,UPI,Delivered,False
+O0114,2026-02-12,2026,2,12,Thursday,False,C019,Yusuf Dar,Srinagar,North,New,P011,Air Fryer,Home & Kitchen,CookSmart,4999,5,24995,Bulk,Credit Card,Delivered,False
+O0033,2026-02-13,2026,2,13,Friday,False,C010,Mehak Bhat,Srinagar,North,Premium,P008,Sneakers,Clothing,StepUp,2999,5,14995,Bulk,Credit Card,Delivered,False
+O0047,2026-02-15,2026,2,15,Sunday,True,C005,Kabir Ali,Lucknow,North,New,P004,Smart Watch,Electronics,FitTech,3299,5,16495,Bulk,Credit Card,Cancelled,True
+O0015,2026-02-16,2026,2,16,Monday,False,C027,Harsh Vardhan,Noida,North,Premium,P011,Air Fryer,Home & Kitchen,CookSmart,4999,3,14997,Small,Credit Card,Cancelled,True
+O0078,2026-02-17,2026,2,17,Tuesday,False,C029,Sameer Qureshi,Jammu,North,New,P004,Smart Watch,Electronics,FitTech,3299,5,16495,Bulk,Cash on Delivery,Delivered,False
+O0050,2026-02-18,2026,2,18,Wednesday,False,C020,Priya Menon,Chennai,South,Premium,P001,Wireless Headphones,Electronics,SoundMax,1499,1,1499,Single,Credit Card,Shipped,False
+O0116,2026-02-19,2026,2,19,Thursday,False,C025,Reyansh Jain,Kolkata,East,New,P010,Electric Kettle,Home & Kitchen,KitchenPro,1499,1,1499,Single,Net Banking,Delivered,False
+O0001,2026-02-19,2026,2,19,Thursday,False,C027,Harsh Vardhan,Noida,North,Premium,P019,Cricket Bat,Sports,BatPro,2499,2,4998,Small,Credit Card,Delivered,False
+O0014,2026-02-20,2026,2,20,Friday,False,C007,Aditya Verma,Pune,West,Regular,P010,Electric Kettle,Home & Kitchen,KitchenPro,1499,4,5996,Bulk,UPI,Shipped,False
+O0024,2026-02-20,2026,2,20,Friday,False,C030,Riya Kapoor,Bengaluru,South,Premium,P001,Wireless Headphones,Electronics,SoundMax,1499,4,5996,Bulk,Net Banking,Delivered,False
+O0117,2026-02-21,2026,2,21,Saturday,True,C019,Yusuf Dar,Srinagar,North,New,P015,Machine Learning Basics,Books,AIPress,999,3,2997,Small,Cash on Delivery,Shipped,False
+O0092,2026-02-21,2026,2,21,Saturday,True,C027,Harsh Vardhan,Noida,North,Premium,P006,Hoodie,Clothing,UrbanWear,1599,2,3198,Small,Debit Card,Delivered,False
+O0067,2026-02-22,2026,2,22,Sunday,True,C005,Kabir Ali,Lucknow,North,New,P017,Yoga Mat,Sports,FitLife,899,1,899,Single,Debit Card,Delivered,False
+O0068,2026-02-22,2026,2,22,Sunday,True,C018,Manya Rao,Bengaluru,South,Regular,P010,Electric Kettle,Home & Kitchen,KitchenPro,1499,2,2998,Small,Debit Card,Delivered,False
+O0055,2026-02-23,2026,2,23,Monday,False,C008,Sara Ahmed,Hyderabad,South,Premium,P009,Coffee Maker,Home & Kitchen,HomeBrew,3499,4,13996,Bulk,Net Banking,Cancelled,True
+O0101,2026-02-24,2026,2,24,Tuesday,False,C009,Arjun Nair,Kochi,South,Regular,P012,Water Bottle,Home & Kitchen,HydroLife,699,1,699,Single,UPI,Delivered,False
+O0097,2026-02-24,2026,2,24,Tuesday,False,C004,Ananya Singh,Jammu,North,Regular,P006,Hoodie,Clothing,UrbanWear,1599,2,3198,Small,Cash on Delivery,Delivered,False
+O0083,2026-02-24,2026,2,24,Tuesday,False,C009,Arjun Nair,Kochi,South,Regular,P013,Python Programming,Books,TechBooks,749,1,749,Single,Debit Card,Shipped,False
+O0016,2026-02-25,2026,2,25,Wednesday,False,C011,Vivaan Kapoor,Jaipur,North,New,P008,Sneakers,Clothing,StepUp,2999,3,8997,Small,UPI,Delivered,False
+O0063,2026-02-25,2026,2,25,Wednesday,False,C030,Riya Kapoor,Bengaluru,South,Premium,P020,Dumbbell Set,Sports,StrongFit,1999,3,5997,Small,Credit Card,Shipped,False
+O0095,2026-02-25,2026,2,25,Wednesday,False,C015,Karan Joshi,Chandigarh,North,Regular,P011,Air Fryer,Home & Kitchen,CookSmart,4999,2,9998,Small,Cash on Delivery,Delivered,False
+O0003,2026-02-26,2026,2,26,Thursday,False,C015,Karan Joshi,Chandigarh,North,Regular,P004,Smart Watch,Electronics,FitTech,3299,1,3299,Single,Cash on Delivery,Delivered,False
+O0017,2026-02-27,2026,2,27,Friday,False,C023,Nikhil Sood,Chandigarh,North,Premium,P011,Air Fryer,Home & Kitchen,CookSmart,4999,4,19996,Bulk,Net Banking,Delivered,False
+O0049,2026-02-27,2026,2,27,Friday,False,C010,Mehak Bhat,Srinagar,North,Premium,P006,Hoodie,Clothing,UrbanWear,1599,3,4797,Small,Cash on Delivery,Delivered,False
+O0044,2026-02-27,2026,2,27,Friday,False,C016,Hiba Sheikh,Srinagar,North,Premium,P019,Cricket Bat,Sports,BatPro,2499,4,9996,Bulk,Credit Card,Delivered,False
+O0085,2026-03-01,2026,3,1,Sunday,True,C028,Inaya Khan,Mumbai,West,Regular,P011,Air Fryer,Home & Kitchen,CookSmart,4999,2,9998,Small,Cash on Delivery,Delivered,False
+O0035,2026-03-01,2026,3,1,Sunday,True,C003,Rohan Mehta,Mumbai,West,Premium,P007,Jacket,Clothing,NorthStyle,2499,2,4998,Small,Net Banking,Cancelled,True
+O0061,2026-03-02,2026,3,2,Monday,False,C020,Priya Menon,Chennai,South,Premium,P002,Mechanical Keyboard,Electronics,KeyPro,2499,2,4998,Small,Credit Card,Delivered,False
+O0073,2026-03-02,2026,3,2,Monday,False,C029,Sameer Qureshi,Jammu,North,New,P004,Smart Watch,Electronics,FitTech,3299,3,9897,Small,Debit Card,Cancelled,True
+O0057,2026-03-02,2026,3,2,Monday,False,C027,Harsh Vardhan,Noida,North,Premium,P008,Sneakers,Clothing,StepUp,2999,2,5998,Small,Cash on Delivery,Delivered,False
+O0103,2026-03-03,2026,3,3,Tuesday,False,C022,Alina Shah,Pune,West,New,P005,Power Bank,Electronics,VoltPlus,1199,1,1199,Single,Debit Card,Delivered,False
+O0004,2026-03-04,2026,3,4,Wednesday,False,C024,Maryam Khan,Hyderabad,South,Regular,P015,Machine Learning Basics,Books,AIPress,999,3,2997,Small,Net Banking,Delivered,False
+O0010,2026-03-05,2026,3,5,Thursday,False,C026,Fatima Noor,Srinagar,North,Regular,P005,Power Bank,Electronics,VoltPlus,1199,2,2398,Small,Debit Card,Shipped,False
+O0030,2026-03-05,2026,3,5,Thursday,False,C017,Dev Patel,Ahmedabad,West,Premium,P010,Electric Kettle,Home & Kitchen,KitchenPro,1499,3,4497,Small,Net Banking,Shipped,False
+O0019,2026-03-05,2026,3,5,Thursday,False,C019,Yusuf Dar,Srinagar,North,New,P017,Yoga Mat,Sports,FitLife,899,4,3596,Bulk,Net Banking,Delivered,False
+O0059,2026-03-09,2026,3,9,Monday,False,C017,Dev Patel,Ahmedabad,West,Premium,P020,Dumbbell Set,Sports,StrongFit,1999,2,3998,Small,Net Banking,Delivered,False
+O0118,2026-03-09,2026,3,9,Monday,False,C025,Reyansh Jain,Kolkata,East,New,P016,Atomic Habits,Books,MindReads,599,4,2396,Bulk,Credit Card,Delivered,False
+O0052,2026-03-10,2026,3,10,Tuesday,False,C024,Maryam Khan,Hyderabad,South,Regular,P008,Sneakers,Clothing,StepUp,2999,5,14995,Bulk,Debit Card,Delivered,False
+O0009,2026-03-13,2026,3,13,Friday,False,C024,Maryam Khan,Hyderabad,South,Regular,P009,Coffee Maker,Home & Kitchen,HomeBrew,3499,2,6998,Small,UPI,Cancelled,True
+O0089,2026-03-14,2026,3,14,Saturday,True,C015,Karan Joshi,Chandigarh,North,Regular,P008,Sneakers,Clothing,StepUp,2999,4,11996,Bulk,Credit Card,Shipped,False
+O0111,2026-03-14,2026,3,14,Saturday,True,C001,Aarav Sharma,Srinagar,North,Premium,P001,Wireless Headphones,Electronics,SoundMax,1499,4,5996,Bulk,Debit Card,Delivered,False
+O0065,2026-03-14,2026,3,14,Saturday,True,C024,Maryam Khan,Hyderabad,South,Regular,P020,Dumbbell Set,Sports,StrongFit,1999,2,3998,Small,Cash on Delivery,Delivered,False
+O0036,2026-03-14,2026,3,14,Saturday,True,C026,Fatima Noor,Srinagar,North,Regular,P016,Atomic Habits,Books,MindReads,599,5,2995,Bulk,Debit Card,Shipped,False
+O0060,2026-03-15,2026,3,15,Sunday,True,C007,Aditya Verma,Pune,West,Regular,P006,Hoodie,Clothing,UrbanWear,1599,1,1599,Single,Debit Card,Cancelled,True
+O0109,2026-03-17,2026,3,17,Tuesday,False,C023,Nikhil Sood,Chandigarh,North,Premium,P019,Cricket Bat,Sports,BatPro,2499,5,12495,Bulk,Debit Card,Cancelled,True
+O0070,2026-03-18,2026,3,18,Wednesday,False,C011,Vivaan Kapoor,Jaipur,North,New,P004,Smart Watch,Electronics,FitTech,3299,2,6598,Small,Net Banking,Delivered,False
+O0053,2026-03-19,2026,3,19,Thursday,False,C021,Aman Kumar,Delhi,North,Regular,P004,Smart Watch,Electronics,FitTech,3299,3,9897,Small,Credit Card,Cancelled,True
+O0074,2026-03-19,2026,3,19,Thursday,False,C014,Sana Malik,Mumbai,West,New,P013,Python Programming,Books,TechBooks,749,4,2996,Bulk,Credit Card,Delivered,False
+O0100,2026-03-19,2026,3,19,Thursday,False,C003,Rohan Mehta,Mumbai,West,Premium,P008,Sneakers,Clothing,StepUp,2999,4,11996,Bulk,Credit Card,Delivered,False
+O0072,2026-03-21,2026,3,21,Saturday,True,C029,Sameer Qureshi,Jammu,North,New,P009,Coffee Maker,Home & Kitchen,HomeBrew,3499,4,13996,Bulk,Net Banking,Cancelled,True
+O0113,2026-03-22,2026,3,22,Sunday,True,C008,Sara Ahmed,Hyderabad,South,Premium,P014,Data Science Handbook,Books,DataPress,899,1,899,Single,UPI,Delivered,False
+O0013,2026-03-22,2026,3,22,Sunday,True,C005,Kabir Ali,Lucknow,North,New,P009,Coffee Maker,Home & Kitchen,HomeBrew,3499,3,10497,Small,Cash on Delivery,Delivered,False
+O0031,2026-03-24,2026,3,24,Tuesday,False,C013,Rahul Das,Kolkata,East,Regular,P014,Data Science Handbook,Books,DataPress,899,2,1798,Small,Debit Card,Delivered,False
+O0062,2026-03-25,2026,3,25,Wednesday,False,C009,Arjun Nair,Kochi,South,Regular,P014,Data Science Handbook,Books,DataPress,899,2,1798,Small,UPI,Delivered,False
+O0077,2026-03-27,2026,3,27,Friday,False,C006,Ishita Gupta,Bengaluru,South,Premium,P020,Dumbbell Set,Sports,StrongFit,1999,3,5997,Small,Net Banking,Delivered,False
+O0008,2026-03-27,2026,3,27,Friday,False,C020,Priya Menon,Chennai,South,Premium,P005,Power Bank,Electronics,VoltPlus,1199,4,4796,Bulk,Debit Card,Delivered,False
+O0087,2026-03-28,2026,3,28,Saturday,True,C006,Ishita Gupta,Bengaluru,South,Premium,P004,Smart Watch,Electronics,FitTech,3299,5,16495,Bulk,Cash on Delivery,Cancelled,True
+O0005,2026-03-29,2026,3,29,Sunday,True,C025,Reyansh Jain,Kolkata,East,New,P009,Coffee Maker,Home & Kitchen,HomeBrew,3499,5,17495,Bulk,Credit Card,Delivered,False
+O0080,2026-03-29,2026,3,29,Sunday,True,C026,Fatima Noor,Srinagar,North,Regular,P019,Cricket Bat,Sports,BatPro,2499,5,12495,Bulk,Debit Card,Delivered,False
+O0037,2026-03-30,2026,3,30,Monday,False,C028,Inaya Khan,Mumbai,West,Regular,P005,Power Bank,Electronics,VoltPlus,1199,1,1199,Single,Credit Card,Delivered,False
